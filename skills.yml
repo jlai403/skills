@@ -11,7 +11,7 @@ install:
     agents: [claude-code, opencode, gemini-cli]
 
   mattpocock/skills:
-    skills: [grilling, grill-me, grill-with-docs, teach, domain-modeling, retro]
+    skills: [grilling, grill-me, grill-with-docs, teach, domain-modeling, retro, improve-codebase-architecture, codebase-design]
     agents: [claude-code, opencode, gemini-cli]
 
   tt-a1i/archify:
