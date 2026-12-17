@@ -41,7 +41,7 @@ Fail fast with descriptive messages at boundaries. Tolerate and skip non-critica
 
 ## Comments
 
-Self-documenting names first. JSDoc only on public API. Comments explain non-obvious *why*, not what. Keep them tight — one or two sentences; a header comment is a paragraph, not an essay. Don't narrate incident history, alternatives considered, or restate what the code already shows.
+Default to no comments. Load the `no-comments` skill before writing or editing code, before pushing, and during every code review; it is the authority on when a comment is allowed.
 
 ## Tests
 
