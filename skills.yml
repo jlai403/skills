@@ -29,3 +29,7 @@ install:
   cloudflare/security-audit-skill:
     skills: [security-audit]
     agents: [claude-code, opencode, gemini-cli]
+
+  emilkowalski/skills:
+    skills: [animate, animate-expo, animation-performance, animation-vocabulary, apple-design, ask-emil, ask-sonner, break-ui, choreograph, emil-design-eng, find-animation-opportunities, gestures, improve-animations, learn-taste, mobile-native, pick-ui-library, prototype, remove-animations, review-animations, write-swift]
+    agents: [claude-code, opencode, gemini-cli]
