@@ -60,6 +60,7 @@ npx skills@1.7.0 remove -g --all -y && rm -rf ~/.agents/skills/*
 
 ```bash
 tests/skill-hygiene/test-skill-hygiene.sh   # static: frontmatter, size, refs; no LLM
+bun test tests/no-comments                  # the comment check script
 ```
 
 Live evals for `software-arch-review` (scenario prompts, fixture generator,
