@@ -20,8 +20,9 @@ Run this skill in three places:
 Keep or add a comment only for:
 
 - `TODO` or `FIXME` markers for future work.
-- A known hack or janky decision that cannot be avoided yet, in one line naming the constraint.
-- Abnormal or surprising behavior from external or third-party APIs, modules, platforms or protocols, such as upstream bugs, undocumented quirks or required workarounds. Name the external source or constraint.
+- `HACK: <constraint>`, one line, for either of:
+  - a hack or janky decision that cannot be avoided yet,
+  - abnormal or surprising behavior from external or third-party APIs, modules, platforms or protocols, such as upstream bugs, undocumented quirks or required workarounds. Name the external source.
 
 Tool directives are not comments. Leave compiler and linter directives, generated-file markers and schema directives such as varlock `# @...` untouched.
 
@@ -38,4 +39,6 @@ Delete comments that:
 
 If deleting a comment leaves the code unclear, rename, extract or restructure until it is clear without it. No internal behavior should need a comment.
 
-Every comment that is not a tool directive must fit one allowed category. Treat any other comment as a defect.
+Every comment that is not a tool directive must carry one of these markers. Treat any other comment as a defect.
+
+A repo hook may enforce the markers. Passing it does not prove a `HACK` reason is real; review still judges that.
