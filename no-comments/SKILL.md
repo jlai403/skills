@@ -9,7 +9,7 @@ The user is allergic to code comments and considers them a toxic parasite in cod
 
 ## Run it
 
-Run this skill in three places:
+Apply this skill at three points:
 
 1. **Before writing or editing code:** write self-explanatory code up front; do not add comments.
 2. **Before commit and push:** inspect the full diff and delete every comment that is not allowed. Do not push until the diff is comment-clean.
@@ -41,4 +41,12 @@ If deleting a comment leaves the code unclear, rename, extract or restructure un
 
 Every comment that is not a tool directive must carry one of these markers. Treat any other comment as a defect.
 
-A repo hook may enforce the markers. Passing it does not prove a `HACK` reason is real; review still judges that.
+## Check script
+
+`scripts/check-comments.mjs`, in this skill's directory, checks these rules. Run it with `bun` or `node` from inside the repo:
+
+- `staged`: added lines in the index. Run it before every commit in a repo without the hook.
+- `lint`: every tracked file. Run it when asked to audit or clean a repo's comments. It only reports.
+- `install`: copies the script to the repo's `scripts/` and adds it to `pre-commit`. Run it only when the user asks. Running it again updates the copy.
+
+It reads line by line: it can flag text inside a multi-line string, and it passes the middle lines of a block comment and file types other than JS, TS, Svelte, Astro, shell and Python. A pass does not replace reading the diff, or judging whether a `HACK` reason is real.
